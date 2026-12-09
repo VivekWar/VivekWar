@@ -1,4 +1,4 @@
-### Hi, I'm Vivek 👋
+### Hi, I'm Vivek 
 
 I’m a third-year undergraduate at **IIT Kanpur** who loves building things from scratch and going deep into how backend systems actually work under the hood. I’m fascinated by system design, software design patterns, and how distributed architectures operate at scale.
 
